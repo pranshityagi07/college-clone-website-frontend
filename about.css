@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+  
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+/* ----------------Header---------------- */
+.header{
+    min-height: 50vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7) , rgba(4,9,30,0.7)), url(eduford_img/eduford_img/background.jpg);
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+nav{
+  display: flex;
+   padding: 2% 6%;
+   justify-content: space-between; 
+  align-items: center; 
+}
+nav img{
+  width: 150px;
+
+}
+.nav-links{
+  flex :1;
+  text-align: right;
+
+}
+.nav-links ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  /* background-color: aqua; */
+  position: relative;
+}
+
+.nav-links ul li a{
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+
+}
+
+.nav-links ul li::after{
+  content: '';
+  width: 0%;
+  height: 2px;
+  background-color: #f44336;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+  width: 100%;
+}
+
+
+nav i{
+  display: none;
+}
+
+@media(max-width : 700px){
+  
+  .nav-links ul{
+    padding: 30px;
+  }
+  .nav-links ul li{
+    display: block;
+  }
+  .nav-links{
+    position: fixed;
+    background-color: #f44336;
+    height: 100vh;
+    width: 200px;
+    top: 0;
+    right: -200px;
+    text-align: left;
+    z-index: 2;
+    transition: 0.5s;
+
+  }
+  nav i{
+    display: block;
+    color: white;
+    margin: 10px;
+    font-size: 25px;
+    cursor: pointer;
+
+  }
+  .text-box h1{
+    font-size: 20px;
+  }
+
+
+}
+
+.text-box{
+  width: 90%;
+  color: white;
+  /* background-color: yellow; */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.text-box h1{
+  font-size: 30px;
+}
+
+/* -------------------about content----------------- */
+
+.about-content{
+    width: 95%;
+    margin: auto;
+    align-items: stretch;
+    gap: 20px;
+    /* background-color: #f44336; */
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    /* min-height: 10vh; */
+}
+
+.aboutus{
+    flex: 1;
+    max-width: 50%; 
+    /* background-color: green; */
+    margin-top: 40px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    /* height: 90%; */
+    justify-content: space-between;
+   
+
+}
+.aboutus h1{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+.aboutus p{
+    margin-bottom: 20px;
+    
+}
+.aboutimg{
+    flex: 1;
+    /* background-color: yellow; */
+    /* width: 45%; */
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 90%; */
+    padding: 0px 3px;
+   
+
+}
+.aboutimg img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    max-width: 100%;
+     object-fit: cover;
+  
+}
+
+#visit-btn{
+  display: inline-block;
+  color: rgb(4, 3, 3);
+  text-decoration: none;
+  border: 1px solid rgb(7, 1, 1);
+  padding: 12px 34px;
+  font-size: 15px;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+  border-radius: 3px;
+  width: 200px;
+  text-align: center;
+
+  /* background-color: pink; */
+}
+
+#visit-btn:hover{
+
+  border: 1px solid #f44336;
+  background-color: #f44336;
+  color: white;
+}
+
+@media (max-width:700px){
+    .about-content{
+        padding: 20px;
+        flex-direction: column;
+    }
+    .aboutus{
+        flex: none;
+        max-width: 100%;
+        text-align: left;
+    }
+    .aboutus h1{
+        font-size: 20px;
+    }
+    .aboutimg{
+        flex: none;
+        width: 100%;
+        height: auto;
+
+    }
+    .aboutimg img{
+        height: auto;
+
+    }
+}
+
+/* -----------Footer---------- */
+.footer{
+  width: 100%;
+  text-align: center;
+  padding: 30px 0;
+}
+.footer h4{
+  margin-top: 20px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.icons i{
+  color: #f44336;
+  margin: 0 13px;
+  cursor: pointer;
+  padding: 5px 4px;
+  border-radius: 50%;
+  
+
+}
+.icons i:hover{
+    background-color: rgb(255, 187, 187);
+}
+
+#copyclaim{
+  margin: 10px;
+  
+}

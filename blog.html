@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website / Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=DM+Sans:ital,opsz,wght@0,9..40,
+100..1000;1,9..40,100..1000&family=Karla:ital,wght@0,200..800;1,200..800&
+family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,
+800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&
+family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <section class="head">
+        <nav >
+            <a href="index.html"><img src="eduford_img/eduford_img/logo.png" alt=logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="ri-close-fill" onclick="hidemenu()"></i>
+                <ul>
+                    <li><a href="index.html">home</a></li>
+                    <li><a target="_self" href="about.html">about</a></li>
+                    <li><a href="courses.html">course</a></li>
+                    <li><a href="blog.html">blog</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                </ul>
+            </div>
+            <i class="ri-menu-line" onmouseover="showmenu()"></i>
+
+        </nav>
+        <div class="blog-box">
+            <h1>Our Certificate & Online Programs for 2025</h1>
+        </div>
+
+        
+    </section>
+    <!-- ------------------Blog Page Content----------- -->
+
+    <section class="blog-content">
+        <div class="rows">
+            <div class="blog-left">
+                <img src="eduford_img/eduford_img/certificate.jpg" alt="certificate">
+                <h2>Our Certificate & Online Programs for 2025</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae saepe in perferendis! Quaerat expedita cumque officia sed blanditiis quae dolor, nostrum pariatur? Perferendis exercitationem commodi aperiam, ipsa molestias rem repellat quo maxime perspiciatis dignissimos natus sapiente in at quidem obcaecati quaerat officia quam incidunt omnis a nihil debitis. Libero, consequuntur.</p>
+           
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam omnis quas ducimus? Eaque totam dicta ad laborum aut perspiciatis debitis, quo, enim asperiores accusantium ullam corporis quaerat tempore neque iure earum laboriosam voluptates perferendis. Laboriosam ullam amet sunt rerum repellat.</p>
+           
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta officia aperiam suscipit fugit earum dolorum atque inventore, tempore minus numquam totam quia quaerat reiciendis corrupti voluptatibus ipsam ducimus consequatur ullam distinctio doloremque excepturi iusto vel nam sunt! Sint qui cupiditate culpa ipsum iste odio laboriosam eos voluptate, velit esse reprehenderit!</p>
+                 <br>
+                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus ea ut atque, quis voluptatem eos esse odit incidunt explicabo fugiat, vero eum a hic impedit?</p>
+            
+
+                 <div class="comment-box">
+                    <h3>Leave a comment</h3>
+                    <form action="" class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                        <input type="email" placeholder="Enter email" id="">
+                        <textarea  rows="5" placeholder="Your comment"></textarea>
+
+                        <button type="submit"  id="comment-btn">Post Comment</button>
+                         <!-- <a id="visit-btn" href="">Post Comment</a> -->
+                    </form>
+                 </div>
+            
+            
+            </div>
+            <div class="blog-right">
+                <h3>Post Catergories</h3>
+                <div>
+                    <span>Data Science</span>
+                    <span>24</span>
+                </div>
+                <div>
+                    <span>IT Consultant</span>
+                    <span>18</span>
+                </div>
+                <div>
+                    <span>Data Analyst</span>
+                    <span>32</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>41</span>
+                </div>
+                <div>
+                    <span>Software Development</span>
+                    <span>08</span>
+                </div>
+                <div>
+                    <span>Network Operator</span>
+                    <span>13</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+ 
+   
+    <!-- -------------Footer----- -->
+     <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam, facilis expedita? <br>Tenetur doloribus id dolorum quis, repudiandae quod aperiam?</p>
+     
+        <div class="icons">
+            <i class="ri-facebook-circle-fill"></i>
+            <i class="ri-instagram-line"></i>
+            <i class="ri-twitter-x-fill"></i>
+            <i class="ri-google-fill"></i>
+            <i class="ri-linkedin-box-fill"></i>
+
+        </div>
+        <p id="copyclaim"> &copy; Copyrighted Content by DecMas 2025</p>
+    
+    </section>
+
+
+
+
+
+
+<!-- --------------JavaScript code------------- -->
+    <script>
+        let navLinks = document.getElementById("navLinks");
+        function showmenu(){
+            navLinks.style.right = "0";
+        }
+
+        function hidemenu(){
+            navLinks.style.right = "-200px"
+        }
+    </script>
+</body>
+</html>
